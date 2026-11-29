@@ -21,7 +21,7 @@
 - Curriculum: Responsive Web Design
 - Cat Photo App: Steps 1–15 Completed
 - Cafe Menu: Steps 1–10 Completed
-- Public Profile: To be added
+- Public Profile: https://www.freecodecamp.org/fcc-70604313-e882-40f4-95b8-3e506bee5fe8
 
 ## 4. Additional Learning Platforms
 
