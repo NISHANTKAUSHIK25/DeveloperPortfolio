@@ -27,3 +27,32 @@
 
 - GeeksforGeeks: Reference platform
 - Kaggle: Reference platform
+---
+
+## Weekly Goals
+
+Week of 23 November 2026:
+
+- [ ] 3 HackerRank Python problems
+- [ ] 1 LeetCode Easy problem
+- [ ] 10 freeCodeCamp steps
+
+---
+
+## Monthly Milestones
+
+- Month 1: Complete 10 HackerRank problems and attempt Python Basic test.
+- Month 2: Solve 10 LeetCode Easy problems and complete HTML LAB on freeCodeCamp.
+- Month 3: Earn HackerRank Python Basic certificate and reach 25 LeetCode Easy problems.
+
+---
+
+## Coding Platform Quick Reference
+
+| Platform | URL | Best For | First Target |
+|---|---|---|---|
+| HackerRank | hackerrank.com | Certificates and skill tests | Python Basic Certificate |
+| LeetCode | leetcode.com | DSA and interview preparation | 25 Easy problems |
+| freeCodeCamp | freecodecamp.org | Web development certifications | Responsive Web Design |
+| GeeksforGeeks | geeksforgeeks.org | CS theory and placement preparation | 2 DSA articles per week |
+| Kaggle | kaggle.com | Data science and ML | Explore one public dataset |
