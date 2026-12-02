@@ -1,25 +1,25 @@
-===== SYSTEM INFORMATION =====
-Date and Time: Wed Dec  2 12:36:44 UTC 2026
-Username: nishant_25-
-Hostname: WIN-N7IIA0GCTQ4
-Operating System:
-Ubuntu 26.04.1 LTS
+===== SYSTEM INFORMATION REPORT =====
+Name: Nishant Kaushik
+Roll Number: 2601730269
+College: K.R. Mangalam University
+Course: B.Tech CSE (AI & ML)
+Date: Wed Dec  2 15:48:52 UTC 2026
 
 ===== CPU INFORMATION =====
-Architecture:                            aarch64
 CPU(s):                                  8
-On-line CPU(s) list:                     0-7
 Model name:                              Oryon
-NUMA node0 CPU(s):                       0-7
 
 ===== MEMORY INFORMATION =====
                total        used        free      shared  buff/cache   available
-Mem:           7.5Gi       570Mi       6.9Gi       4.0Mi       273Mi       7.0Gi
+Mem:           7.5Gi       608Mi       6.9Gi       4.1Mi       214Mi       7.0Gi
 Swap:          2.0Gi          0B       2.0Gi
+Total Memory: 7.5Gi
+Used Memory: 606Mi
 
-===== DISK INFORMATION =====
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/sdd       1007G  1.7G  954G   1% /
+===== TOP 3 CPU PROCESSES =====
+    PID COMMAND         %CPU
+   1189 wsl-pro-service  0.2
+     89 systemd-udevd    0.0
+    673 systemd          0.0
 
-===== CURRENT USER =====
-nishant_25-
+Report generated successfully.

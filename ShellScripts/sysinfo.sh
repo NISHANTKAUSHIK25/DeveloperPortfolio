@@ -1,24 +1,25 @@
 #!/bin/bash
 
-echo "===== SYSTEM INFORMATION ====="
-echo "Date and Time: $(date)"
-echo "Username: $(whoami)"
-echo "Hostname: $(hostname)"
-echo "Operating System:"
-grep PRETTY_NAME /etc/os-release | cut -d '"' -f2
+echo "===== SYSTEM INFORMATION REPORT ====="
+echo "Name: Nishant Kaushik"
+echo "Roll Number: 2601730269"
+echo "College: K.R. Mangalam University"
+echo "Course: B.Tech CSE (AI & ML)"
+echo "Date: $(date)"
 
 echo
 echo "===== CPU INFORMATION ====="
-lscpu | grep -E "Architecture|CPU\(s\)|Model name"
+lscpu | grep -E "Model name|^CPU\(s\):"
 
 echo
 echo "===== MEMORY INFORMATION ====="
 free -h
+echo "Total Memory: $(free -h | awk '/Mem:/ {print $2}')"
+echo "Used Memory: $(free -h | awk '/Mem:/ {print $3}')"
 
 echo
-echo "===== DISK INFORMATION ====="
-df -h /
+echo "===== TOP 3 CPU PROCESSES ====="
+ps -eo pid,comm,%cpu --sort=-%cpu | head -4
 
 echo
-echo "===== CURRENT USER ====="
-whoami
+echo "Report generated successfully."
