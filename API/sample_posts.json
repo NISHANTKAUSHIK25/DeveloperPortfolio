@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Learning Linux Commands",
+    "body": "Practising basic Linux commands and shell scripting.",
+    "userId": 1
+  },
+  {
+    "id": 2,
+    "title": "Building a Developer Portfolio",
+    "body": "Creating a personal portfolio using HTML, CSS and JavaScript.",
+    "userId": 1
+  },
+  {
+    "id": 3,
+    "title": "Exploring GitHub API",
+    "body": "Learning how to retrieve and store profile information using APIs.",
+    "userId": 1
+  }
+]
