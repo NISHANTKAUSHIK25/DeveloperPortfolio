@@ -20,6 +20,7 @@ I am a Computer Science Engineering student interested in programming, software 
 |---|---|---|---|
 | [CSE103 Lab Repository](https://github.com/NISHANTKAUSHIK25/cse103-lab-LAB3) | CSE103 lab work covering Git/GitHub workflows, shell scripting, and REST API interaction | Git, Python, Bash | Active |
 | Developer Portfolio | Personal portfolio and project index | Markdown, GitHub | Active |
+| [DeveloperPortfolio](https://github.com/NISHANTKAUSHIK25/DeveloperPortfolio) | Beginner Developer Ecosystem Portfolio | Linux, Bash, Python, Git, HTML | Completed |
 ## Portfolio Sections
 
 - Q1 — Linux Commands and System Documentation
