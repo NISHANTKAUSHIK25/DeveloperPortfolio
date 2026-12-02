@@ -3,7 +3,7 @@
 ## PERSONALised SIX-SEMESTER LEARNING ROADMAP
 
 **Student:** Nishant Kaushik  
-**Programme:** B.Tech CSE  
+**Programme:** B.Tech CSE (AI & ML)  
 **Current Semester:** Semester 1  
 **Specialisation:** Track B — Data Science & Artificial Intelligence / Machine Learning  
 **Long-Term Goal:** MS in Computer Science / AI in the USA  

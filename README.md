@@ -1,6 +1,6 @@
 # Nishant Kaushik — Developer Portfolio
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024–2028
+> B.Tech CSE (AI & ML) Student | K.R. Mangalam University, Gurugram | Batch 2026–2030
 
 ## About Me
 
@@ -19,7 +19,6 @@ I am a Computer Science Engineering student interested in programming, software 
 | Project | Description | Technologies | Status |
 |---|---|---|---|
 | [CSE103 Lab Repository](https://github.com/NISHANTKAUSHIK25/cse103-lab-LAB3) | CSE103 lab work covering Git/GitHub workflows, shell scripting, and REST API interaction | Git, Python, Bash | Active |
-| Developer Portfolio | Personal portfolio and project index | Markdown, GitHub | Active |
 | [DeveloperPortfolio](https://github.com/NISHANTKAUSHIK25/DeveloperPortfolio) | Beginner Developer Ecosystem Portfolio | Linux, Bash, Python, Git, HTML | Completed |
 ## Portfolio Sections
 
@@ -30,11 +29,11 @@ I am a Computer Science Engineering student interested in programming, software 
 
 ## Education
 
-**B.Tech — Computer Science and Engineering**
+**B.Tech — Computer Science and Engineering (AI & ML)**
 
 K.R. Mangalam University, Gurugram, Haryana
 
-2024–2028
+2026–2030
 
 ## Contact
 
