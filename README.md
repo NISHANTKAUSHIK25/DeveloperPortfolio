@@ -20,6 +20,12 @@ I am a Computer Science Engineering student interested in programming, software 
 |---|---|---|---|
 | [CSE103 Lab Repository](https://github.com/NISHANTKAUSHIK25/cse103-lab-LAB3) | CSE103 lab work covering Git/GitHub workflows, shell scripting, and REST API interaction | Git, Python, Bash | Active |
 | Developer Portfolio | Personal portfolio and project index | Markdown, GitHub | Active |
+## Portfolio Sections
+
+- Q1 — Linux Commands and System Documentation
+- Q2 — Shell Scripting and Automation
+- Q3 — GitHub Repository and API Interaction
+- Q4 — Developer Portfolio and Career Roadmap
 
 ## Education
 
